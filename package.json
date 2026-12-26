@@ -1,0 +1,20 @@
+{
+  "name": "assignment2-zhanybekov",
+  "version": "1.0.0",
+  "description": "Songs JSON API with Express (Web Technologies 2, Assignment 2)",
+  "main": "src/server.js",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Duman Zhanybekov",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
